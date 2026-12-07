@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>PumpSniper — Privacy Policy</title>
-  <meta name="description" content="Privacy policy of PumpSniper, the real-time analyzer for pump.fun tokens on Solana: no account, no wallet and no personal data collected.">
+  <meta name="description" content="Privacy policy of PumpSniper, the real-time analyzer for pump.fun tokens on Solana: no account or wallet needed, and what data the app and its ad provider process.">
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500;600&display=swap');
 
@@ -217,29 +217,40 @@
 
   <main>
     <div class="badge">PRIVACY POLICY</div>
-    <h1>We don't collect<br>personal data.</h1>
-    <p style="color: var(--sub); font-size: 15px; margin-bottom: 12px;">No account. No wallet. No personal data.</p>
-    <p class="updated">Last updated: September 17, 2026</p>
+    <h1>Your data,<br>in plain words.</h1>
+    <p style="color: var(--sub); font-size: 15px; margin-bottom: 12px;">No account. No wallet. We never ask for your name or email.</p>
+    <p class="updated">Last updated: December 7, 2026</p>
 
     <div class="summary-card">
       <p>
         PumpSniper is a <strong>read-only analytics tool</strong> for pump.fun tokens.
-        We do not require account registration, we do not collect personal information,
-        and we do not connect to your crypto wallet.
-        Your privacy is fully protected.
+        You do not need an account and we do not connect to your crypto wallet.
+        We do process a limited amount of data to deliver notifications and to understand how the app is used,
+        and our advertising provider (Google AdMob) processes data to show ads. This page describes both.
       </p>
     </div>
 
     <section>
       <h2><span class="num">01</span> Information We Collect</h2>
-      <p>PumpSniper does not collect any personally identifiable information. The app operates by:</p>
+      <p>If you enable push notifications, we store the following on our server:</p>
       <ul>
-        <li>Connecting to our server via WebSocket to receive real-time token data</li>
-        <li>Storing your app preferences (settings, favorites, notes) locally on your device only</li>
-        <li>No account creation required</li>
-        <li>No wallet connection required</li>
-        <li>Limited, non-identifying usage statistics (see section 09)</li>
+        <li>Your device's <span class="highlight">push token</span></li>
+        <li>Your platform (iOS or Android) and the app language</li>
+        <li>When the app was first and last used, and on how many days</li>
+        <li>When you open a Photon or Axiom link, which token it relates to and which alert led to it</li>
+        <li>When the app asked your device to show its rating prompt</li>
+        <li>From an upcoming app update: when you open one of our notifications (see section 09)</li>
       </ul>
+      <p>
+        To show prices and token details, the app also sends our server the
+        <span class="highlight">addresses (mints) of the tokens</span> in your visible list, including your favorites
+        and the tokens you open. These requests carry no push token or account. We use the addresses only to look up
+        current market data; we do not record who requested them or link them to you.
+      </p>
+      <p>
+        Like any internet service, our server receives your IP address when the app connects. We use it to limit
+        abusive traffic, and our hosting provider may keep standard server logs.
+      </p>
     </section>
 
     <section>
@@ -254,29 +265,39 @@
 
     <section>
       <h2><span class="num">03</span> Third-Party Services</h2>
-      <p>We use the following third-party services to provide the app's functionality:</p>
+      <p>Services that receive data from your device:</p>
+      <ul>
+        <li><span class="highlight">Railway</span> — hosts our server</li>
+        <li><span class="highlight">Expo</span> — push notification delivery and over-the-air app updates (your push token or device push identifier, an app installation identifier, app version, IP address)</li>
+        <li><span class="highlight">Apple Push Notification service</span> and <span class="highlight">Firebase Cloud Messaging</span> (Google) — deliver notifications to iOS and Android devices</li>
+        <li><span class="highlight">DexScreener</span> — token market data (the app requests the token you are viewing)</li>
+        <li><span class="highlight">CoinGecko</span> — SOL price</li>
+        <li><span class="highlight">Google AdMob</span> — advertising (see section 10)</li>
+      </ul>
+      <p>Services our server uses for public blockchain data, which do not receive data about you:</p>
       <ul>
         <li><span class="highlight">Helius</span> — Solana blockchain data provider</li>
-        <li><span class="highlight">DexScreener</span> — Token market data</li>
-        <li><span class="highlight">Pumpportal</span> — Real-time pump.fun token feed</li>
-        <li><span class="highlight">Expo / Apple Push Notification Service</span> — Push notifications</li>
-        <li><span class="highlight">Google AdMob</span> — Banner ads (see section 10)</li>
+        <li><span class="highlight">PumpPortal</span> — real-time pump.fun token feed</li>
       </ul>
-      <p>These services may process technical data such as IP addresses in accordance with their own privacy policies.</p>
+      <p>
+        These services process technical data such as IP addresses according to their own privacy policies.
+        Some of them are located outside the European Economic Area.
+      </p>
     </section>
 
     <section>
       <h2><span class="num">04</span> Local Storage</h2>
-      <p>
-        The following data is stored <span class="highlight">locally on your device only</span>
-        and is never transmitted to our servers:
-      </p>
+      <p>The following is stored <span class="highlight">on your device</span>:</p>
       <ul>
         <li>App settings and preferences</li>
-        <li>Favorite tokens</li>
+        <li>Your list of favorite tokens</li>
         <li>Personal notes on tokens</li>
         <li>Tracked token alerts</li>
       </ul>
+      <p>
+        Your notes, settings and alert rules are not sent to our server. The lists themselves are not uploaded,
+        but the app requests current data for the tokens in them as described in section 01.
+      </p>
     </section>
 
     <section>
@@ -284,8 +305,9 @@
       <p>
         If you enable push notifications, your device's push token is stored on our server
         to send you token alerts and to measure app usage (see section 09).
-        This token is not linked to your name, email, or any account, and cannot be used
-        to identify you personally.
+        The token is not linked to your name, email, or any account.
+        You can turn notifications off in the app or in your device settings. We then stop sending them.
+        How long the stored data is kept, and how to have it deleted, is described in section 11.
       </p>
     </section>
 
@@ -310,7 +332,8 @@
       <h2><span class="num">08</span> Contact</h2>
       <p>If you have any questions about this Privacy Policy, please contact us:</p>
       <div class="contact-card">
-        <p>Developer: <span class="highlight">Harri Heikkilä</span><br>
+        <p>Developer: <span class="highlight">Harri Heikkilä (Haraltti Apps)</span><br>
+        Email: <a href="mailto:pumpsniperx@gmail.com" style="color: var(--accent);">pumpsniperx@gmail.com</a><br>
         Apple Developer Team ID: 7X755ZD6J7<br>
         Country: Finland</p>
       </div>
@@ -318,42 +341,110 @@
 
     <section>
       <h2><span class="num">09</span> Usage Analytics</h2>
-      <p>We collect limited, non-identifying usage data to understand how the app is used and to improve it:</p>
+      <p>We collect limited usage data to understand how the app is used and to improve it:</p>
       <ul>
         <li>When affiliate links (Photon, Axiom) are opened, and which token they relate to</li>
         <li>Which alerts lead to link opens, and how quickly</li>
-        <li>Aggregated daily counts of active devices</li>
+        <li>Daily counts of active devices</li>
+        <li>
+          From an upcoming app update: when you open one of our notifications, with the notification type,
+          the related token or report, your platform and the app version. For these records we store only a
+          one-way hash of your push token, not the token itself.
+        </li>
       </ul>
       <p>
-        This data is linked only to your device's push token, never to your name, email, or any account.
-        It is stored on our own servers and is never shared with advertisers, data brokers, or any third party.
+        This data is linked to your device through its push token (or a hash of it), never to your name, email,
+        or any account. It is stored on our own servers and is not shared with advertisers or data brokers.
         We do not use it for advertising, and we do not combine it with data from other apps or websites.
       </p>
       <p>
         Affiliate links contain a referral code. When you open one, the destination service (Photon or Axiom)
-        sees that a visitor arrived via PumpSniper — but we never send your device token or any identifier to them.
+        sees that a visitor arrived via PumpSniper, but we never send your push token or any identifier to them.
       </p>
     </section>
 
     <section>
       <h2><span class="num">10</span> Advertising</h2>
       <p>
-        PumpSniper displays banner ads provided by <span class="highlight">Google AdMob</span>.
-        To serve these ads, AdMob may collect your device's advertising identifier
-        and technical information about your device.
+        PumpSniper displays <span class="highlight">banner ads and app open ads</span> (a full-screen ad shown
+        when you open or return to the app) provided by <span class="highlight">Google AdMob</span>.
+        To serve these ads, the Google Mobile Ads software in the app may collect and share with Google:
+      </p>
+      <ul>
+        <li>Your IP address, and an approximate location derived from it (the app does not request location permission)</li>
+        <li>Device identifiers: on Android the advertising ID; also other app or device identifiers used by Google. On iOS the app does not ask for tracking permission and does not access the advertising identifier (IDFA)</li>
+        <li>Usage and advertising data, such as app launches, taps and the ads you have seen</li>
+        <li>Diagnostic data, such as crash logs and performance information</li>
+      </ul>
+      <p>
+        We request <span class="highlight">non-personalized ads only</span>, so ads are not selected based on your
+        past behaviour. Google still processes the data above to deliver ads, limit how often you see them,
+        measure them and prevent fraud.
       </p>
       <p>
-        We have configured AdMob to serve <span class="highlight">non-personalized ads only</span>.
-        This means ads are not based on your past behaviour, and your data is not combined
-        with data from other apps or websites for advertising purposes.
+        <span class="highlight">Consent:</span> in the European Economic Area and the United Kingdom the app shows
+        Google's consent dialog. You can change your choices at any time in the app under
+        Settings &rarr; Ad privacy &rarr; Ad privacy choices. On Android you can also reset or delete the
+        advertising ID in your device settings.
       </p>
       <p>
         Google's privacy policy:
         <a href="https://policies.google.com/technologies/partner-sites" style="color: var(--accent);">policies.google.com/technologies/partner-sites</a>
       </p>
       <p>
-        The usage data described in section 09 (push token, affiliate link opens) is separate
-        from advertising and is never shared with AdMob or any advertiser.
+        The usage data described in section 09 is separate from advertising and is not shared with AdMob
+        or any advertiser.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">11</span> Data Retention and Deletion</h2>
+      <p>
+        Device records are deleted after 12 months without use, and click and notification-open records are
+        anonymised after 12 months, or earlier on request.
+      </p>
+      <p>
+        To ask us to delete your data, email
+        <a href="mailto:pumpsniperx@gmail.com" style="color: var(--accent);">pumpsniperx@gmail.com</a>.
+        Because we have no account or name for you, we can only find your data with your device's push token.
+        An upcoming app update will let you copy it from Settings so you can include it in your request.
+      </p>
+      <p>We will delete the records linked to that token:</p>
+      <ul>
+        <li>The push token, platform and language</li>
+        <li>The app usage record (first and last use, active days, rating prompt time)</li>
+        <li>Photon and Axiom link-open records</li>
+        <li>Notification-open records</li>
+      </ul>
+      <p>
+        Data stored only on your device is removed when you uninstall the app. Data collected by Google for
+        advertising is handled by Google under its own privacy policy.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">12</span> Your Rights Under the GDPR</h2>
+      <p>
+        <span class="highlight">Controller:</span> Harri Heikkilä (Haraltti Apps), Finland.
+        Contact: <a href="mailto:pumpsniperx@gmail.com" style="color: var(--accent);">pumpsniperx@gmail.com</a>
+      </p>
+      <p>We process data on the following legal bases:</p>
+      <ul>
+        <li><span class="highlight">Legitimate interest:</span> running the service, sending push notifications and compiling usage statistics</li>
+        <li><span class="highlight">Consent:</span> advertising through Google AdMob, including personalised advertising, follows the choices you make in Google's consent dialog. We currently request non-personalized ads only. You can change or withdraw your consent at any time (see section 10)</li>
+      </ul>
+      <p>You have the right to:</p>
+      <ul>
+        <li>access the data we hold about you</li>
+        <li>have incorrect data corrected</li>
+        <li>have your data deleted (see section 11)</li>
+        <li>object to processing based on legitimate interest</li>
+        <li>ask us to restrict the processing of your data</li>
+        <li>receive the data you have provided to us in a portable format, where this right applies</li>
+      </ul>
+      <p>
+        To use these rights, email us. You also have the right to lodge a complaint with the Finnish Data Protection
+        Ombudsman (<a href="https://tietosuoja.fi/en" style="color: var(--accent);">tietosuoja.fi</a>).
       </p>
     </section>
 

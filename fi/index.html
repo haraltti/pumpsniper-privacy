@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="fi" data-lang="fi" data-default="false" data-alt='{"en":"/pumpsniper-privacy/","fi":"/pumpsniper-privacy/fi/"}'>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PumpSniper — Tietosuojaseloste</title>
+  <meta name="description" content="PumpSniperin, pump.fun-kolikoiden reaaliaikaisen analysoijan, tietosuojaseloste: ei tiliä eikä lompakkoa, ja mitä tietoja sovellus ja sen mainoskumppani käsittelevät.">
+  <link rel="canonical" href="https://haraltti.github.io/pumpsniper-privacy/fi/">
+  <link rel="alternate" hreflang="en" href="https://haraltti.github.io/pumpsniper-privacy/">
+  <link rel="alternate" hreflang="fi" href="https://haraltti.github.io/pumpsniper-privacy/fi/">
+  <link rel="alternate" hreflang="x-default" href="https://haraltti.github.io/pumpsniper-privacy/">
+  <script src="/assets/apppages/lang.js"></script>
+  <style>
+    @import url('/assets/pumpsniper/fonts.css');
+
+    :root {
+      --bg: #0a0a0a;
+      --card: #111111;
+      --border: #222222;
+      --text: #f0f0f0;
+      --sub: #888888;
+      --accent: #4ade80;
+      --accent2: #22c55e;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      font-weight: 300;
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 24px 40px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo {
+      font-family: 'Space Mono', monospace;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: -0.5px;
+    }
+
+    .logo span {
+      color: var(--sub);
+      font-weight: 400;
+    }
+
+    .logo a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .logo a:hover {
+      text-decoration: underline;
+    }
+
+    /* Link to the Haraltti Apps front page, right end of the header */
+    .hdr-right { margin-left: auto; display: flex; align-items: center; gap: 8px; }
+    .lang { display: flex; gap: 4px; }
+    .lang a { font-family: 'Space Mono', monospace; font-size: 12px; color: var(--sub); text-decoration: none; padding: 5px 9px; border: 1px solid var(--border); border-radius: 8px; }
+    .lang a:hover { color: var(--text); }
+    .lang a[aria-current] { color: var(--accent); border-color: var(--accent); }
+    .hub-link { display: inline-flex; align-items: center; gap: 7px; font-family: 'Space Mono', monospace; font-size: 12px; white-space: nowrap; color: var(--sub); text-decoration: none; padding: 6px 10px; border: 1px solid transparent; border-radius: 8px; }
+    .hub-link:hover { color: var(--text); border-color: var(--border); }
+
+    footer a {
+      color: var(--sub);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: var(--accent);
+    }
+
+    footer .current { color: #444; }
+    footer .sep { margin: 0 10px; color: #555; }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 60px 40px 80px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(74, 222, 128, 0.1);
+      border: 1px solid rgba(74, 222, 128, 0.3);
+      color: var(--accent);
+      font-family: 'Space Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 1px;
+      padding: 4px 10px;
+      border-radius: 4px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 36px;
+      font-weight: 600;
+      letter-spacing: -1px;
+      margin-bottom: 8px;
+      line-height: 1.2;
+    }
+
+    .updated {
+      color: var(--sub);
+      font-size: 13px;
+      margin-bottom: 48px;
+      font-family: 'Space Mono', monospace;
+    }
+
+    .summary-card {
+      background: rgba(74, 222, 128, 0.05);
+      border: 1px solid rgba(74, 222, 128, 0.2);
+      border-radius: 12px;
+      padding: 24px 28px;
+      margin-bottom: 48px;
+    }
+
+    .summary-card p {
+      font-size: 15px;
+      color: #ccc;
+      line-height: 1.7;
+    }
+
+    .summary-card strong {
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    section {
+      margin-bottom: 40px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-child {
+      border-bottom: none;
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 16px;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2 .num {
+      font-family: 'Space Mono', monospace;
+      font-size: 12px;
+      color: var(--accent);
+      background: rgba(74, 222, 128, 0.1);
+      padding: 2px 7px;
+      border-radius: 4px;
+    }
+
+    p {
+      font-size: 15px;
+      color: #aaa;
+      margin-bottom: 12px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 12px 0;
+    }
+
+    ul li {
+      font-size: 15px;
+      color: #aaa;
+      padding: 6px 0 6px 20px;
+      position: relative;
+    }
+
+    ul li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-size: 12px;
+    }
+
+    .highlight {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .contact-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px 28px;
+      margin-top: 16px;
+    }
+
+    .contact-card p {
+      margin: 0;
+      font-size: 14px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px;
+      text-align: center;
+      color: var(--sub);
+      font-size: 12px;
+      font-family: 'Space Mono', monospace;
+      line-height: 2;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo"><a href="https://haraltti.github.io/pumpsniper/fi/">← PumpSniper</a> <span>/ tietosuoja</span></div>
+    <div class="hdr-right"><nav class="lang" aria-label="Kieli"><a href="/pumpsniper-privacy/" hreflang="en" lang="en" data-set-lang="en">EN</a><a href="/pumpsniper-privacy/fi/" hreflang="fi" lang="fi" data-set-lang="fi" aria-current="true">FI</a></nav><a class="hub-link" href="/fi/"><svg viewBox="0 0 16 16" width="13" height="13" fill="currentColor" aria-hidden="true"><rect x="1" y="1" width="6" height="6" rx="1.5"/><rect x="9" y="1" width="6" height="6" rx="1.5"/><rect x="1" y="9" width="6" height="6" rx="1.5"/><rect x="9" y="9" width="6" height="6" rx="1.5"/></svg>Haraltti Apps</a></div>
+  </header>
+
+  <main>
+    <div class="badge">TIETOSUOJASELOSTE</div>
+    <h1>Tietosi,<br>selkokielellä.</h1>
+    <p style="color: var(--sub); font-size: 15px; margin-bottom: 12px;">Ei tiliä. Ei lompakkoa. Emme koskaan kysy nimeäsi tai sähköpostiosoitettasi.</p>
+    <p class="updated">Päivitetty 7.12.2026</p>
+
+    <div class="summary-card">
+      <p>
+        PumpSniper on pump.fun-kolikoiden <strong>analyysityökalu, joka vain lukee dataa</strong>.
+        Et tarvitse tiliä, emmekä yhdistä kryptolompakkoosi.
+        Käsittelemme rajallisen määrän tietoja ilmoitusten toimittamiseksi ja sen ymmärtämiseksi, miten sovellusta käytetään,
+        ja mainoskumppanimme (Google AdMob) käsittelee tietoja mainosten näyttämiseksi. Tällä sivulla kerrotaan molemmista.
+      </p>
+    </div>
+
+    <section>
+      <h2><span class="num">01</span> Keräämämme tiedot</h2>
+      <p>Jos otat push-ilmoitukset käyttöön, tallennamme palvelimellemme:</p>
+      <ul>
+        <li>laitteesi <span class="highlight">push-tokenin</span></li>
+        <li>alustasi (iOS tai Android) ja sovelluksen kielen</li>
+        <li>milloin sovellusta käytettiin ensimmäisen ja viimeisen kerran ja kuinka monena päivänä</li>
+        <li>kun avaat Photon- tai Axiom-linkin, mihin kolikkoon se liittyy ja mikä hälytys johti siihen</li>
+        <li>milloin sovellus pyysi laitettasi näyttämään arviointikehotteen</li>
+        <li>tulevasta sovelluspäivityksestä alkaen: milloin avaat jonkin ilmoituksistamme (ks. kohta 09)</li>
+      </ul>
+      <p>
+        Hintojen ja kolikoiden tietojen näyttämiseksi sovellus lähettää palvelimellemme myös näkyvässä listassasi olevien
+        <span class="highlight">kolikoiden osoitteet (mintit)</span>, mukaan lukien suosikkisi ja avaamasi kolikot.
+        Näissä pyynnöissä ei ole push-tokenia eikä tiliä. Käytämme osoitteita vain ajantasaisten markkinatietojen hakemiseen;
+        emme tallenna, kuka niitä pyysi, emmekä yhdistä niitä sinuun.
+      </p>
+      <p>
+        Kuten mikä tahansa internetpalvelu, palvelimemme saa IP-osoitteesi, kun sovellus muodostaa yhteyden. Käytämme sitä
+        väärinkäytösliikenteen rajoittamiseen, ja palveluntarjoajamme voi säilyttää tavanomaisia palvelinlokeja.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">02</span> Lohkoketjudata</h2>
+      <p>
+        PumpSniper analysoi Solana-verkon <span class="highlight">julkisesti saatavilla olevaa lohkoketjudataa</span>,
+        mukaan lukien kolikoiden luojien lompakko-osoitteet ja transaktiohistoriat.
+        Tämä data on lohkoketjun luonteen vuoksi julkista, eikä se ole sovellettavan tietosuojalainsäädännön
+        tarkoittamaa henkilötietoa.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">03</span> Kolmansien osapuolten palvelut</h2>
+      <p>Palvelut, jotka saavat tietoja laitteeltasi:</p>
+      <ul>
+        <li><span class="highlight">Railway</span> — palvelimemme ylläpito</li>
+        <li><span class="highlight">Expo</span> — push-ilmoitusten toimitus ja sovelluksen etäpäivitykset (push-tokenisi tai laitteen push-tunniste, sovellusasennuksen tunniste, sovelluksen versio, IP-osoite)</li>
+        <li><span class="highlight">Apple Push Notification service</span> ja <span class="highlight">Firebase Cloud Messaging</span> (Google) — ilmoitusten toimitus iOS- ja Android-laitteisiin</li>
+        <li><span class="highlight">DexScreener</span> — kolikoiden markkinatiedot (sovellus pyytää katsomasi kolikon tiedot)</li>
+        <li><span class="highlight">CoinGecko</span> — SOLin hinta</li>
+        <li><span class="highlight">Google AdMob</span> — mainonta (ks. kohta 10)</li>
+      </ul>
+      <p>Palvelut, joita palvelimemme käyttää julkiseen lohkoketjudataan ja jotka eivät saa sinua koskevia tietoja:</p>
+      <ul>
+        <li><span class="highlight">Helius</span> — Solana-lohkoketjun datapalvelu</li>
+        <li><span class="highlight">PumpPortal</span> — pump.fun-kolikoiden reaaliaikainen syöte</li>
+      </ul>
+      <p>
+        Nämä palvelut käsittelevät teknisiä tietoja, kuten IP-osoitteita, omien tietosuojakäytäntöjensä mukaisesti.
+        Osa niistä sijaitsee Euroopan talousalueen ulkopuolella.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">04</span> Laitteelle tallennettavat tiedot</h2>
+      <p>Seuraavat tiedot tallennetaan <span class="highlight">laitteellesi</span>:</p>
+      <ul>
+        <li>sovelluksen asetukset</li>
+        <li>suosikkikolikoidesi lista</li>
+        <li>omat muistiinpanosi kolikoista</li>
+        <li>seuraamiesi kolikoiden hälytykset</li>
+      </ul>
+      <p>
+        Muistiinpanojasi, asetuksiasi ja hälytyssääntöjäsi ei lähetetä palvelimellemme. Itse listoja ei lähetetä,
+        mutta sovellus hakee niissä olevien kolikoiden ajantasaiset tiedot kohdassa 01 kuvatulla tavalla.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">05</span> Push-ilmoitukset</h2>
+      <p>
+        Jos otat push-ilmoitukset käyttöön, laitteesi push-token tallennetaan palvelimellemme,
+        jotta voimme lähettää sinulle kolikkohälytyksiä ja mitata sovelluksen käyttöä (ks. kohta 09).
+        Tokenia ei yhdistetä nimeesi, sähköpostiosoitteeseesi eikä mihinkään tiliin.
+        Voit poistaa ilmoitukset käytöstä sovelluksessa tai laitteesi asetuksissa, jolloin lopetamme niiden lähettämisen.
+        Tallennettujen tietojen säilytysajasta ja poistamisesta kerrotaan kohdassa 11.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">06</span> Lapset</h2>
+      <p>
+        PumpSniperia ei ole tarkoitettu alle 18-vuotiaille.
+        Emme tietoisesti kerää tietoja lapsilta.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">07</span> Muutokset tähän selosteeseen</h2>
+      <p>
+        Voimme päivittää tätä tietosuojaselostetta ajoittain.
+        Muutokset näkyvät sivun yläreunan päivityspäivämäärässä.
+        Sovelluksen käytön jatkaminen muutosten jälkeen tarkoittaa päivitetyn selosteen hyväksymistä.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">08</span> Yhteystiedot</h2>
+      <p>Jos sinulla on kysyttävää tästä tietosuojaselosteesta, ota yhteyttä:</p>
+      <div class="contact-card">
+        <p>Kehittäjä: <span class="highlight">Harri Heikkilä (Haraltti Apps)</span><br>
+        Sähköposti: <a href="mailto:pumpsniperx@gmail.com" style="color: var(--accent);">pumpsniperx@gmail.com</a><br>
+        Apple Developer Team ID: 7X755ZD6J7<br>
+        Maa: Suomi</p>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">09</span> Käyttötilastot</h2>
+      <p>Keräämme rajallisesti käyttötietoja ymmärtääksemme, miten sovellusta käytetään, ja parantaaksemme sitä:</p>
+      <ul>
+        <li>milloin kumppanilinkkejä (Photon, Axiom) avataan ja mihin kolikkoon ne liittyvät</li>
+        <li>mitkä hälytykset johtavat linkkien avaamiseen ja kuinka nopeasti</li>
+        <li>aktiivisten laitteiden päivittäiset määrät</li>
+        <li>
+          tulevasta sovelluspäivityksestä alkaen: milloin avaat jonkin ilmoituksistamme sekä ilmoituksen tyyppi,
+          siihen liittyvä kolikko tai raportti, alustasi ja sovelluksen versio. Näihin tietoihin tallennamme vain
+          push-tokenisi yksisuuntaisen tiivisteen (hash), emme itse tokenia.
+        </li>
+      </ul>
+      <p>
+        Nämä tiedot yhdistetään laitteeseesi sen push-tokenin (tai sen tiivisteen) kautta, mutta ei koskaan nimeesi,
+        sähköpostiosoitteeseesi tai mihinkään tiliin. Ne tallennetaan omille palvelimillemme, eikä niitä jaeta
+        mainostajille tai tietojen välittäjille. Emme käytä niitä mainontaan emmekä yhdistä niitä muiden sovellusten tai
+        verkkosivustojen tietoihin.
+      </p>
+      <p>
+        Kumppanilinkeissä on suosittelukoodi. Kun avaat linkin, kohdepalvelu (Photon tai Axiom) näkee, että kävijä tuli
+        PumpSniperin kautta, mutta emme koskaan lähetä sille push-tokeniasi tai muuta tunnistetta.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">10</span> Mainonta</h2>
+      <p>
+        PumpSniper näyttää <span class="highlight">bannerimainoksia ja avausmainoksia</span> (koko näytön mainos, joka
+        näytetään, kun avaat sovelluksen tai palaat siihen). Mainokset toimittaa <span class="highlight">Google AdMob</span>.
+        Mainosten näyttämiseksi sovelluksen Google Mobile Ads -ohjelmisto voi kerätä ja jakaa Googlelle:
+      </p>
+      <ul>
+        <li>IP-osoitteesi ja siitä päätellyn likimääräisen sijainnin (sovellus ei pyydä sijaintilupaa)</li>
+        <li>laitetunnisteita: Androidilla mainostunnuksen sekä muita Googlen käyttämiä sovellus- tai laitetunnisteita. iOS:llä sovellus ei pyydä seurantalupaa eikä käytä mainostunnistetta (IDFA)</li>
+        <li>käyttö- ja mainostietoja, kuten sovelluksen käynnistyksiä, napautuksia ja näkemiäsi mainoksia</li>
+        <li>diagnostiikkatietoja, kuten kaatumislokeja ja suorituskykytietoja</li>
+      </ul>
+      <p>
+        Pyydämme <span class="highlight">vain ei-personoituja mainoksia</span>, joten mainoksia ei valita aiemman
+        toimintasi perusteella. Google käsittelee silti yllä mainittuja tietoja mainosten toimittamiseksi, niiden
+        näyttökertojen rajoittamiseksi, mittaamiseksi ja väärinkäytösten estämiseksi.
+      </p>
+      <p>
+        <span class="highlight">Suostumus:</span> Euroopan talousalueella ja Yhdistyneessä kuningaskunnassa sovellus näyttää
+        Googlen suostumusikkunan. Voit muuttaa valintojasi milloin tahansa sovelluksen kohdassa
+        Asetukset &rarr; Mainosten tietosuoja &rarr; Mainosten tietosuojavalinnat. Androidilla voit myös nollata tai
+        poistaa mainostunnuksen laitteen asetuksista.
+      </p>
+      <p>
+        Googlen tietosuojakäytäntö:
+        <a href="https://policies.google.com/technologies/partner-sites?hl=fi" style="color: var(--accent);">policies.google.com/technologies/partner-sites</a>
+      </p>
+      <p>
+        Kohdassa 09 kuvatut käyttötiedot ovat erillään mainonnasta, eikä niitä jaeta AdMobille
+        tai millekään mainostajalle.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">11</span> Tietojen säilytys ja poistaminen</h2>
+      <p>
+        Laitetiedot poistetaan, kun laitetta ei ole käytetty 12 kuukauteen, ja linkkien ja ilmoitusten avaustiedot
+        anonymisoidaan 12 kuukauden kuluttua tai pyynnöstä aiemmin.
+      </p>
+      <p>
+        Voit pyytää tietojesi poistamista sähköpostitse osoitteesta
+        <a href="mailto:pumpsniperx@gmail.com" style="color: var(--accent);">pumpsniperx@gmail.com</a>.
+        Koska meillä ei ole tiliäsi eikä nimeäsi, löydämme tietosi vain laitteesi push-tokenin avulla.
+        Tulevassa sovelluspäivityksessä voit kopioida sen asetuksista ja liittää sen pyyntöösi.
+      </p>
+      <p>Poistamme kyseiseen tokeniin liittyvät tiedot:</p>
+      <ul>
+        <li>push-token, alusta ja kieli</li>
+        <li>sovelluksen käyttötiedot (ensimmäinen ja viimeinen käyttökerta, aktiiviset päivät, arviointikehotteen ajankohta)</li>
+        <li>Photon- ja Axiom-linkkien avaustiedot</li>
+        <li>ilmoitusten avaustiedot</li>
+      </ul>
+      <p>
+        Vain laitteellesi tallennetut tiedot poistuvat, kun poistat sovelluksen. Googlen mainontaa varten keräämiä
+        tietoja Google käsittelee oman tietosuojakäytäntönsä mukaisesti.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">12</span> Oikeutesi tietosuoja-asetuksen (GDPR) mukaan</h2>
+      <p>
+        <span class="highlight">Rekisterinpitäjä:</span> Harri Heikkilä (Haraltti Apps), Suomi.
+        Yhteystiedot: <a href="mailto:pumpsniperx@gmail.com" style="color: var(--accent);">pumpsniperx@gmail.com</a>
+      </p>
+      <p>Käsittelemme tietoja seuraavilla oikeusperusteilla:</p>
+      <ul>
+        <li><span class="highlight">Oikeutettu etu:</span> palvelun ylläpito, push-ilmoitusten lähettäminen ja käyttötilastojen kokoaminen</li>
+        <li><span class="highlight">Suostumus:</span> Google AdMobin kautta tapahtuva mainonta, myös personoitu mainonta, noudattaa Googlen suostumusikkunassa tekemiäsi valintoja. Pyydämme tällä hetkellä vain ei-personoituja mainoksia. Voit muuttaa tai peruuttaa suostumuksesi milloin tahansa (ks. kohta 10)</li>
+      </ul>
+      <p>Sinulla on oikeus:</p>
+      <ul>
+        <li>saada pääsy sinusta tallentamiimme tietoihin</li>
+        <li>saada virheelliset tiedot oikaistuiksi</li>
+        <li>saada tietosi poistetuiksi (ks. kohta 11)</li>
+        <li>vastustaa oikeutettuun etuun perustuvaa käsittelyä</li>
+        <li>pyytää meitä rajoittamaan tietojesi käsittelyä</li>
+        <li>saada meille antamasi tiedot siirrettävässä muodossa, jos tämä oikeus soveltuu</li>
+      </ul>
+      <p>
+        Voit käyttää näitä oikeuksia lähettämällä meille sähköpostia. Sinulla on myös oikeus tehdä valitus
+        tietosuojavaltuutetun toimistolle (<a href="https://tietosuoja.fi" style="color: var(--accent);">tietosuoja.fi</a>).
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <div>
+      <a href="https://haraltti.github.io/pumpsniper/fi/">PumpSniper</a><span class="sep">·</span><a href="https://haraltti.github.io/pumpsniper-support/fi/">Tuki</a><span class="sep">·</span><span class="current" aria-current="page">Tietosuoja</span><span class="sep">·</span><a href="https://x.com/PumpSniperApp">X</a>
+    </div>
+    <div>© 2026 PumpSniper · Tehty 💚 Suomessa</div>
+  </footer>
+
+</body>
+</html>

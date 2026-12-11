@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="ja" data-lang="ja" data-default="false" data-alt='{"en":"/pumpsniper-privacy/","fi":"/pumpsniper-privacy/fi/","ja":"/pumpsniper-privacy/ja/"}'>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PumpSniper｜プライバシーポリシー</title>
+  <meta name="description" content="Solanaのpump.funトークンをリアルタイムで分析するPumpSniperのプライバシーポリシー：アカウントやウォレットは不要、アプリと広告配信事業者が処理するデータについて。">
+  <link rel="canonical" href="https://haraltti.github.io/pumpsniper-privacy/ja/">
+  <link rel="alternate" hreflang="en" href="https://haraltti.github.io/pumpsniper-privacy/">
+  <link rel="alternate" hreflang="fi" href="https://haraltti.github.io/pumpsniper-privacy/fi/">
+  <link rel="alternate" hreflang="ja" href="https://haraltti.github.io/pumpsniper-privacy/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://haraltti.github.io/pumpsniper-privacy/">
+  <script src="/assets/apppages/lang.js"></script>
+  <style>
+    @import url('/assets/pumpsniper/fonts.css');
+
+    :root {
+      --bg: #0a0a0a;
+      --card: #111111;
+      --border: #222222;
+      --text: #f0f0f0;
+      --sub: #888888;
+      --accent: #4ade80;
+      --accent2: #22c55e;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      font-weight: 300;
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 24px 40px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo {
+      font-family: 'Space Mono', monospace;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: -0.5px;
+    }
+
+    .logo span {
+      color: var(--sub);
+      font-weight: 400;
+    }
+
+    .logo a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .logo a:hover {
+      text-decoration: underline;
+    }
+
+    /* Link to the Haraltti Apps front page, right end of the header */
+    .hdr-right { margin-left: auto; display: flex; align-items: center; gap: 8px; }
+    .lang { display: flex; gap: 4px; }
+    .lang a { font-family: 'Space Mono', monospace; font-size: 12px; color: var(--sub); text-decoration: none; padding: 5px 9px; border: 1px solid var(--border); border-radius: 8px; }
+    .lang a:hover { color: var(--text); }
+    .lang a[aria-current] { color: var(--accent); border-color: var(--accent); }
+    .hub-link { display: inline-flex; align-items: center; gap: 7px; font-family: 'Space Mono', monospace; font-size: 12px; white-space: nowrap; color: var(--sub); text-decoration: none; padding: 6px 10px; border: 1px solid transparent; border-radius: 8px; }
+    .hub-link:hover { color: var(--text); border-color: var(--border); }
+
+    footer a {
+      color: var(--sub);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: var(--accent);
+    }
+
+    footer .current { color: #444; }
+    footer .sep { margin: 0 10px; color: #555; }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 60px 40px 80px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(74, 222, 128, 0.1);
+      border: 1px solid rgba(74, 222, 128, 0.3);
+      color: var(--accent);
+      font-family: 'Space Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 1px;
+      padding: 4px 10px;
+      border-radius: 4px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 36px;
+      font-weight: 600;
+      letter-spacing: -1px;
+      margin-bottom: 8px;
+      line-height: 1.2;
+    }
+
+    .updated {
+      color: var(--sub);
+      font-size: 13px;
+      margin-bottom: 48px;
+      font-family: 'Space Mono', monospace;
+    }
+
+    .summary-card {
+      background: rgba(74, 222, 128, 0.05);
+      border: 1px solid rgba(74, 222, 128, 0.2);
+      border-radius: 12px;
+      padding: 24px 28px;
+      margin-bottom: 48px;
+    }
+
+    .summary-card p {
+      font-size: 15px;
+      color: #ccc;
+      line-height: 1.7;
+    }
+
+    .summary-card strong {
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    section {
+      margin-bottom: 40px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-child {
+      border-bottom: none;
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 16px;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2 .num {
+      font-family: 'Space Mono', monospace;
+      font-size: 12px;
+      color: var(--accent);
+      background: rgba(74, 222, 128, 0.1);
+      padding: 2px 7px;
+      border-radius: 4px;
+    }
+
+    p {
+      font-size: 15px;
+      color: #aaa;
+      margin-bottom: 12px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 12px 0;
+    }
+
+    ul li {
+      font-size: 15px;
+      color: #aaa;
+      padding: 6px 0 6px 20px;
+      position: relative;
+    }
+
+    ul li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-size: 12px;
+    }
+
+    .highlight {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .contact-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px 28px;
+      margin-top: 16px;
+    }
+
+    .contact-card p {
+      margin: 0;
+      font-size: 14px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px;
+      text-align: center;
+      color: var(--sub);
+      font-size: 12px;
+      font-family: 'Space Mono', monospace;
+      line-height: 2;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo"><a href="https://haraltti.github.io/pumpsniper/ja/">← PumpSniper</a> <span>/ プライバシー</span></div>
+    <div class="hdr-right"><nav class="lang" aria-label="言語"><a href="/pumpsniper-privacy/" hreflang="en" lang="en" data-set-lang="en">EN</a><a href="/pumpsniper-privacy/fi/" hreflang="fi" lang="fi" data-set-lang="fi">FI</a><a href="/pumpsniper-privacy/ja/" hreflang="ja" lang="ja" data-set-lang="ja" aria-current="true">JA</a></nav><a class="hub-link" href="/ja/"><svg viewBox="0 0 16 16" width="13" height="13" fill="currentColor" aria-hidden="true"><rect x="1" y="1" width="6" height="6" rx="1.5"/><rect x="9" y="1" width="6" height="6" rx="1.5"/><rect x="1" y="9" width="6" height="6" rx="1.5"/><rect x="9" y="9" width="6" height="6" rx="1.5"/></svg>Haraltti Apps</a></div>
+  </header>
+
+  <main>
+    <div class="badge">プライバシーポリシー</div>
+    <h1>あなたのデータについて、<br>わかりやすく。</h1>
+    <p style="color: var(--sub); font-size: 15px; margin-bottom: 12px;">アカウントなし。ウォレットなし。お名前やメールアドレスを尋ねることはありません。</p>
+    <p class="updated">最終更新：2026年12月7日</p>
+
+    <div class="summary-card">
+      <p>
+        PumpSniperは、pump.funトークンのための<strong>データを読み取るだけの分析ツール</strong>です。
+        アカウントは不要で、暗号資産ウォレットに接続することもありません。
+        通知の配信とアプリの利用状況の把握のために限られたデータを処理し、
+        広告配信事業者（Google AdMob）は広告を表示するためにデータを処理します。このページでは、その両方について説明します。
+      </p>
+    </div>
+
+    <section>
+      <h2><span class="num">01</span> 収集する情報</h2>
+      <p>プッシュ通知をオンにすると、次の情報を私たちのサーバーに保存します。</p>
+      <ul>
+        <li>端末の<span class="highlight">プッシュトークン</span></li>
+        <li>プラットフォーム（iOSまたはAndroid）とアプリの言語</li>
+        <li>アプリを最初と最後に使った日時、使った日数</li>
+        <li>PhotonまたはAxiomのリンクを開いたとき、関連するトークンと、そのきっかけになったアラート</li>
+        <li>アプリが端末に評価のお願いの表示を求めた日時</li>
+        <li>今後のアプリのアップデート以降：私たちの通知を開いたとき（セクション09参照）</li>
+      </ul>
+      <p>
+        価格やトークンの詳細を表示するため、アプリは表示中のリスト（お気に入りや開いたトークンを含む）にある
+        <span class="highlight">トークンのアドレス（ミント）</span>も私たちのサーバーに送信します。
+        これらのリクエストにはプッシュトークンもアカウントも含まれません。アドレスは最新の市場データの取得にだけ使い、
+        誰がリクエストしたかを記録したり、お客様と結び付けたりすることはありません。
+      </p>
+      <p>
+        ほかのインターネットサービスと同じく、アプリが接続すると私たちのサーバーはIPアドレスを受け取ります。
+        IPアドレスは不正なトラフィックの制限に使い、ホスティング事業者が標準的なサーバーログを保管する場合があります。
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">02</span> オンチェーンデータ</h2>
+      <p>
+        PumpSniperは、Solanaネットワークの<span class="highlight">公開されているブロックチェーンデータ</span>
+        （トークン作成者のウォレットアドレスや取引履歴を含む）を分析します。
+        このデータはブロックチェーンの性質上公開されているものであり、
+        適用されるプライバシー法上の個人情報には当たりません。
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">03</span> 第三者のサービス</h2>
+      <p>お客様の端末からデータを受け取るサービス：</p>
+      <ul>
+        <li><span class="highlight">Railway</span> — 私たちのサーバーのホスティング</li>
+        <li><span class="highlight">Expo</span> — プッシュ通知の配信とアプリの無線アップデート（プッシュトークンまたは端末のプッシュ識別子、アプリのインストール識別子、アプリのバージョン、IPアドレス）</li>
+        <li><span class="highlight">Apple Push Notification service</span>と<span class="highlight">Firebase Cloud Messaging</span>（Google） — iOSとAndroidの端末への通知の配信</li>
+        <li><span class="highlight">DexScreener</span> — トークンの市場データ（アプリは表示中のトークンのデータをリクエストします）</li>
+        <li><span class="highlight">CoinGecko</span> — SOLの価格</li>
+        <li><span class="highlight">Google AdMob</span> — 広告（セクション10参照）</li>
+      </ul>
+      <p>私たちのサーバーが公開ブロックチェーンデータのために使い、お客様に関するデータを受け取らないサービス：</p>
+      <ul>
+        <li><span class="highlight">Helius</span> — Solanaブロックチェーンのデータプロバイダー</li>
+        <li><span class="highlight">PumpPortal</span> — pump.funトークンのリアルタイムフィード</li>
+      </ul>
+      <p>
+        これらのサービスは、IPアドレスなどの技術的なデータを各社のプライバシーポリシーに従って処理します。
+        一部のサービスは欧州経済領域の外にあります。
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">04</span> 端末内の保存</h2>
+      <p>次の情報は<span class="highlight">お客様の端末</span>に保存されます。</p>
+      <ul>
+        <li>アプリの設定</li>
+        <li>お気に入りのトークンのリスト</li>
+        <li>トークンに付けた個人的なメモ</li>
+        <li>追跡中のトークンのアラート</li>
+      </ul>
+      <p>
+        メモ、設定、アラートのルールが私たちのサーバーに送信されることはありません。リスト自体はアップロードされませんが、
+        セクション01で説明したとおり、アプリはリスト内のトークンの最新データをリクエストします。
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">05</span> プッシュ通知</h2>
+      <p>
+        プッシュ通知をオンにすると、トークンのアラートを送信し、アプリの利用状況を測定するために（セクション09参照）、
+        端末のプッシュトークンが私たちのサーバーに保存されます。
+        このトークンがお名前、メールアドレス、アカウントと結び付けられることはありません。
+        通知はアプリまたは端末の設定でオフにでき、オフにすると私たちは通知の送信を停止します。
+        保存されたデータの保存期間と削除方法はセクション11で説明しています。
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">06</span> 子どものプライバシー</h2>
+      <p>
+        PumpSniperは18歳未満の方を対象としていません。
+        私たちが子どもから故意に情報を収集することはありません。
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">07</span> このポリシーの変更</h2>
+      <p>
+        このプライバシーポリシーは随時更新することがあります。
+        変更はこのページ上部の日付に反映されます。
+        変更後もアプリを使い続けることで、更新後のポリシーに同意したものとみなされます。
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">08</span> お問い合わせ</h2>
+      <p>このプライバシーポリシーについてご質問がある場合は、こちらまでご連絡ください。</p>
+      <div class="contact-card">
+        <p>開発者：<span class="highlight">Harri Heikkilä（Haraltti Apps）</span><br>
+        メール：<a href="mailto:pumpsniperx@gmail.com" style="color: var(--accent);">pumpsniperx@gmail.com</a><br>
+        Apple Developer Team ID：7X755ZD6J7<br>
+        国：フィンランド</p>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">09</span> 利用状況の分析</h2>
+      <p>アプリの使われ方を把握して改善するために、限られた利用データを収集します。</p>
+      <ul>
+        <li>アフィリエイトリンク（Photon、Axiom）が開かれた日時と、関連するトークン</li>
+        <li>どのアラートがリンクを開くきっかけになったか、またその速さ</li>
+        <li>アクティブな端末の1日あたりの数</li>
+        <li>
+          今後のアプリのアップデート以降：私たちの通知を開いたときの日時、通知の種類、
+          関連するトークンまたはレポート、プラットフォーム、アプリのバージョン。これらの記録には
+          プッシュトークンそのものではなく、その一方向ハッシュだけを保存します。
+        </li>
+      </ul>
+      <p>
+        このデータはプッシュトークン（またはそのハッシュ）を通じて端末と結び付けられますが、お名前、メールアドレス、
+        アカウントと結び付けられることはありません。データは私たち自身のサーバーに保存され、広告主やデータブローカーと
+        共有されることはありません。広告に使うことも、ほかのアプリやウェブサイトのデータと組み合わせることもありません。
+      </p>
+      <p>
+        アフィリエイトリンクには紹介コードが含まれています。リンクを開くと、リンク先のサービス（PhotonまたはAxiom）は
+        訪問者がPumpSniper経由で来たことを知りますが、私たちがプッシュトークンやその他の識別子を送ることはありません。
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">10</span> 広告</h2>
+      <p>
+        PumpSniperは、<span class="highlight">Google AdMob</span>が配信する<span class="highlight">バナー広告とアプリ起動時の広告</span>
+        （アプリを開いたときや戻ったときに表示される全画面広告）を表示します。
+        広告を配信するため、アプリ内のGoogle Mobile Adsソフトウェアは次の情報を収集し、Googleと共有することがあります。
+      </p>
+      <ul>
+        <li>IPアドレスと、そこから推定されるおおよその位置（アプリが位置情報の許可を求めることはありません）</li>
+        <li>端末識別子：Androidでは広告ID、およびGoogleが使うその他のアプリ識別子や端末識別子。iOSでは、アプリはトラッキングの許可を求めず、広告識別子（IDFA）にもアクセスしません</li>
+        <li>アプリの起動、タップ、表示された広告などの利用データと広告データ</li>
+        <li>クラッシュログやパフォーマンス情報などの診断データ</li>
+      </ul>
+      <p>
+        私たちは<span class="highlight">パーソナライズされない広告だけ</span>をリクエストしているため、
+        過去の行動に基づいて広告が選ばれることはありません。それでもGoogleは、広告の配信、表示回数の制限、
+        効果測定、不正防止のために上記のデータを処理します。
+      </p>
+      <p>
+        <span class="highlight">同意：</span>欧州経済領域と英国では、アプリはGoogleの同意ダイアログを表示します。
+        選択はいつでもアプリの Settings &rarr; Ad privacy &rarr; Ad privacy choices で変更できます。
+        Androidでは端末の設定で広告IDのリセットや削除もできます。
+      </p>
+      <p>
+        Googleのプライバシーポリシー：
+        <a href="https://policies.google.com/technologies/partner-sites?hl=ja" style="color: var(--accent);">policies.google.com/technologies/partner-sites</a>
+      </p>
+      <p>
+        セクション09の利用データは広告とは別のもので、AdMobやその他の広告主と共有されることはありません。
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">11</span> データの保存期間と削除</h2>
+      <p>
+        端末の記録は12か月使われなかった時点で削除し、クリックと通知を開いた記録は12か月後、
+        またはご請求があればそれより早く匿名化します。
+      </p>
+      <p>
+        データの削除をご希望の場合は、
+        <a href="mailto:pumpsniperx@gmail.com" style="color: var(--accent);">pumpsniperx@gmail.com</a>
+        までメールでご連絡ください。お客様のアカウントやお名前はわからないため、データを見つけるには端末のプッシュトークンが必要です。
+        今後のアプリのアップデートで、設定からプッシュトークンをコピーしてご請求に添えられるようになります。
+      </p>
+      <p>そのトークンに結び付いた次の記録を削除します。</p>
+      <ul>
+        <li>プッシュトークン、プラットフォーム、言語</li>
+        <li>アプリの利用記録（最初と最後の利用、利用日数、評価のお願いの表示日時）</li>
+        <li>PhotonとAxiomのリンクを開いた記録</li>
+        <li>通知を開いた記録</li>
+      </ul>
+      <p>
+        端末の中だけに保存されているデータは、アプリを削除すると消去されます。Googleが広告のために収集したデータは、
+        Googleが自社のプライバシーポリシーに従って取り扱います。
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">12</span> GDPRに基づくお客様の権利</h2>
+      <p>
+        <span class="highlight">管理者：</span>Harri Heikkilä（Haraltti Apps）、フィンランド。
+        連絡先：<a href="mailto:pumpsniperx@gmail.com" style="color: var(--accent);">pumpsniperx@gmail.com</a>
+      </p>
+      <p>私たちは次の法的根拠に基づいてデータを処理します。</p>
+      <ul>
+        <li><span class="highlight">正当な利益：</span>サービスの運営、プッシュ通知の送信、利用統計の作成</li>
+        <li><span class="highlight">同意：</span>Google AdMobによる広告（パーソナライズ広告を含む）は、Googleの同意ダイアログでのお客様の選択に従います。現在はパーソナライズされない広告だけをリクエストしています。同意はいつでも変更または撤回できます（セクション10参照）</li>
+      </ul>
+      <p>お客様には次の権利があります。</p>
+      <ul>
+        <li>私たちが保有するお客様のデータにアクセスする権利</li>
+        <li>誤ったデータを訂正してもらう権利</li>
+        <li>データを削除してもらう権利（セクション11参照）</li>
+        <li>正当な利益に基づく処理に異議を唱える権利</li>
+        <li>データの処理の制限を求める権利</li>
+        <li>この権利が適用される場合、提供したデータを持ち運び可能な形式で受け取る権利</li>
+      </ul>
+      <p>
+        これらの権利を行使するには、メールでご連絡ください。また、フィンランドのデータ保護オンブズマン事務局
+        （<a href="https://tietosuoja.fi/en" style="color: var(--accent);">tietosuoja.fi</a>）に苦情を申し立てる権利もあります。
+      </p>
+      <p>
+        この日本語版は参考のための翻訳です。内容に相違がある場合は<a href="https://haraltti.github.io/pumpsniper-privacy/" style="color: var(--accent);">英語版</a>が優先します。
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <div>
+      <a href="https://haraltti.github.io/pumpsniper/ja/">PumpSniper</a><span class="sep">·</span><a href="https://haraltti.github.io/pumpsniper-support/ja/">サポート</a><span class="sep">·</span><span class="current" aria-current="page">プライバシー</span><span class="sep">·</span><a href="https://x.com/PumpSniperApp">X</a>
+    </div>
+    <div>© 2026 PumpSniper · Made with 💚 in Finland（フィンランド製）</div>
+  </footer>
+
+</body>
+</html>

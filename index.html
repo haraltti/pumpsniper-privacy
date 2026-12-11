@@ -59,6 +59,11 @@
       text-decoration: underline;
     }
 
+    /* Link to the Haraltti Apps front page, right end of the header */
+    .hub-link { margin-left: auto; }
+    .hub-link { display: inline-flex; align-items: center; gap: 7px; font-family: 'Space Mono', monospace; font-size: 12px; white-space: nowrap; color: var(--sub); text-decoration: none; padding: 6px 10px; border: 1px solid transparent; border-radius: 8px; }
+    .hub-link:hover { color: var(--text); border-color: var(--border); }
+
     footer a {
       color: var(--sub);
       text-decoration: none;
@@ -213,6 +218,7 @@
 
   <header>
     <div class="logo"><a href="https://haraltti.github.io/pumpsniper/">← PumpSniper</a> <span>/ privacy</span></div>
+    <a class="hub-link" href="https://haraltti.github.io/"><svg viewBox="0 0 16 16" width="13" height="13" fill="currentColor" aria-hidden="true"><rect x="1" y="1" width="6" height="6" rx="1.5"/><rect x="9" y="1" width="6" height="6" rx="1.5"/><rect x="1" y="9" width="6" height="6" rx="1.5"/><rect x="9" y="9" width="6" height="6" rx="1.5"/></svg>Haraltti Apps</a>
   </header>
 
   <main>
